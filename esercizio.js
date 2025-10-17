@@ -32,8 +32,17 @@ console.log(typeof false);
 /*
 5  NULL --> è una variabile senza valore come undefined, ma è stata svuotata di proposito(let emanule = null)
 6  OBJECT --> serve per raggruppare più informazioni insieme,come se fosse una scatola con etichette
-7  ARRAY --> è come object ma serve per creare liste di cose
+7  ARRAY --> è come object ma serve per creare liste di cose senza la necessità di inserire la chiave
  */
+
+let emanuele = [
+    "sargeni",
+    25,
+    "epicode",
+
+];
+console.log(emanuele);
+console.log(typeof emanuele);
 
 
 
@@ -56,28 +65,36 @@ console.log(persona);
 
 
 /* ESERCIZIO 3
- Scriti il codice necessario ad effettuare un addizione (una somma) dei numeri 12 e 20.
+ Scrivi il codice necessario ad effettuare un addizione (una somma) dei numeri 12 e 20.
 */
 
-/* SCRIVI QUI LA TUA RISPOSTA */
+ let num1 = 12;
+ let num2 = 20
+ let somma = num1 + num2;
+ console.log(somma); 
 
 /* ESERCIZIO 4
  Crea una variable di nome "x" e assegna ad essa il numero 12.
 */
 
-/* SCRIVI QUI LA TUA RISPOSTA */
+ let X = 12;
+ console.log(X);
 
 /* ESERCIZIO 5
  Crea una variable chiamata "name" e assegna ad essa il tuo nome, sotto forma di stringa.
 */
 
-/* SCRIVI QUI LA TUA RISPOSTA */
+let Name = "emanuele"
+console.log(Name);
 
 /* ESERCIZIO 6
  Esegui una sottrazione tra i numeri 4 e la variable "x" appena dichiarata (che contiene il numero 12).
 */
 
-/* SCRIVI QUI LA TUA RISPOSTA */
+let num = 4;
+let sottrazione = X - 4;
+console.log(sottrazione);
+
 
 /* ESERCIZIO 7
  Crea due variabili: "name1" e "name2". Assegna a name1 la stringa "john", e assegna a name2 la stringa "John" (con la J maiuscola!).
@@ -86,4 +103,9 @@ console.log(persona);
  NON HAI BISOGNO DI UN BLOCCO IF/ELSE. E' sufficiente utilizzare console.log().
 */
 
-/* SCRIVI QUI LA TUA RISPOSTA */
+let name1 = "jonh";
+let name2 = "Jonh";
+console.log(name1 !== name2);
+console.log(name1 === name2);
+console.log(name1.toLowerCase() === name2.toLowerCase());
+
